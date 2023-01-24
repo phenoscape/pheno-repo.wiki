@@ -24,3 +24,6 @@
 * Chalepogenus vogeli
 * Tapinotaspis sabularum
 * Onthophagus taurus
+* Xenomerus ergenna
+* Gryonoides brasiliensis
+* Evania appendigaster
