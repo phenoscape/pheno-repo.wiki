@@ -1,3 +1,25 @@
 
 * Agapostemon texanus
 * Bombus vagans
+* Chalepogenus caeruleus
+* Chalepogenus calceolariae
+* Chalepogenus clypeolatus
+* Chalepogenus cocuccii
+* Chalepogenus crassifasciatus
+* Chalepogenus goeldianus
+* Chalepogenus herbsti
+* Chalepogenus Holmberg
+* Chalepogenus luciane
+* Chalepogenus muelleri
+* Chalepogenus neffi
+* Chalepogenus nigripes
+* Chalepogenus parvus
+* Chalepogenus perimelaena
+* Chalepogenus rasmusseni
+* Chalepogenus roitmani
+* Chalepogenus rozeni
+* Chalepogenus rufipes
+* Chalepogenus subcaeruleus
+* Chalepogenus unicolor
+* Chalepogenus vogeli
+* Tapinotaspis sabularum
