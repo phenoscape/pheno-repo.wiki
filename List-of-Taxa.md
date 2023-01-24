@@ -24,7 +24,6 @@
 "Chalepogenus vogeli"^^xsd:string
 "Tapinotaspis sabularum"^^xsd:string
 "Onthophagus taurus"^^xsd:string
-
-* Xenomerus ergenna
-* Gryonoides brasiliensis
-* Evania appendigaster
+"Xenomerus ergenna"^^xsd:string
+"Gryonoides brasiliensis"^^xsd:string
+"Evania appendigaster"^^xsd:string
