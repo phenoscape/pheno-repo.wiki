@@ -1,4 +1,3 @@
-
 "Agapostemon texanus"^^xsd:string
 "Bombus vagans"^^xsd:string
 "Chalepogenus caeruleus"^^xsd:string
