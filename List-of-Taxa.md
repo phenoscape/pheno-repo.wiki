@@ -26,3 +26,6 @@
 "Xenomerus ergenna"^^xsd:string
 "Gryonoides brasiliensis"^^xsd:string
 "Evania appendigaster"^^xsd:string
+"Scarabaeus sacer"^^xsd:string 
+"Scarabaeus radama"^^xsd:string 
+"Phanaeus haroldi"^^xsd:string
