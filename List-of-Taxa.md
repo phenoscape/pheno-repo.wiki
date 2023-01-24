@@ -23,3 +23,4 @@
 * Chalepogenus unicolor
 * Chalepogenus vogeli
 * Tapinotaspis sabularum
+* Onthophagus taurus
