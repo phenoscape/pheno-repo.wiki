@@ -54,3 +54,6 @@ LIMIT 1000
 "Scarabaeus sacer"^^xsd:string 
 "Scarabaeus radama"^^xsd:string 
 "Phanaeus haroldi"^^xsd:string
+"Onthophagus acuminatus"^^xsd:string
+"Odontaeus armiger"^^xsd:string
+"Bubas bison"^^xsd:string
