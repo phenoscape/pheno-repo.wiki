@@ -1,3 +1,25 @@
+# SPARQL
+
+[Taxon query, click here.](https://yasgui.triply.cc/#)
+
+```sparql
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT *
+WHERE {
+  VALUES ?name {
+"Agapostemon texanus"^^xsd:string
+"Agapostemon"^^xsd:string
+ }
+  ?taxon rdfs:label ?name .
+}
+LIMIT 1000
+```
+
+# Taxa
+
 "Agapostemon texanus"^^xsd:string
 "Agapostemon"^^xsd:string
 "Bombus vagans"^^xsd:string
