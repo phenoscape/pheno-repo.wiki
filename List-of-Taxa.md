@@ -1,4 +1,5 @@
 "Agapostemon texanus"^^xsd:string
+"Agapostemon"^^xsd:string
 "Bombus vagans"^^xsd:string
 "Chalepogenus caeruleus"^^xsd:string
 "Chalepogenus calceolariae"^^xsd:string
