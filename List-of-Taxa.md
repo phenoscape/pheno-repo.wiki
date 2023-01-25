@@ -20,6 +20,8 @@ LIMIT 1000
 
 # Taxa
 
+## Add your taxa here
+
 "Agapostemon texanus"^^xsd:string
 "Agapostemon"^^xsd:string
 "Bombus vagans"^^xsd:string
